@@ -209,8 +209,8 @@
       "title": "Wednesday Party"
     },
     {
-      "iso": "2026-12-27",
-      "date": "27 ARA 2026",
+      "iso": "2026-11-27",
+      "date": "27 KAS 2026",
       "city": "Antalya",
       "venue": "Patrick Irish Pub",
       "title": "Friday Party"
@@ -235,5 +235,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:47:14.640Z"
+  "updatedAt": "2026-12-04T01:47:20.753Z"
 }

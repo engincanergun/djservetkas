@@ -202,8 +202,8 @@
       "title": "Friday Party"
     },
     {
-      "iso": "",
-      "date": "",
+      "iso": "2026-12-25",
+      "date": "25 ARA 2026",
       "city": "",
       "venue": "",
       "title": "Yeni etkinlik"
@@ -221,5 +221,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:45:27.344Z"
+  "updatedAt": "2026-12-04T01:45:30.397Z"
 }

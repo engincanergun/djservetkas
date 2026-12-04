@@ -207,6 +207,13 @@
       "city": "Antalya",
       "venue": "Patrick Irish Pub",
       "title": "Wednesday Party"
+    },
+    {
+      "iso": "",
+      "date": "",
+      "city": "",
+      "venue": "",
+      "title": "Yeni etkinlik"
     }
   ],
   "eventVisuals": {
@@ -221,5 +228,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:46:18.351Z"
+  "updatedAt": "2026-12-04T01:46:21.451Z"
 }

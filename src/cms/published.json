@@ -209,8 +209,8 @@
       "title": "Wednesday Party"
     },
     {
-      "iso": "",
-      "date": "",
+      "iso": "2026-12-27",
+      "date": "27 ARA 2026",
       "city": "",
       "venue": "",
       "title": "Yeni etkinlik"
@@ -228,5 +228,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:46:21.451Z"
+  "updatedAt": "2026-12-04T01:46:27.183Z"
 }

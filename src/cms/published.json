@@ -209,11 +209,11 @@
       "title": "Wednesday Party"
     },
     {
-      "iso": "",
-      "date": "",
+      "iso": "2026-12-27",
+      "date": "27 ARA 2026",
       "city": "",
       "venue": "",
-      "title": "Yeni etFriday Partykinlik"
+      "title": "Friday Party"
     }
   ],
   "eventVisuals": {
@@ -228,5 +228,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:46:32.833Z"
+  "updatedAt": "2026-12-04T01:46:39.037Z"
 }

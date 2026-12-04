@@ -228,6 +228,13 @@
       "city": "Antalya-Belek",
       "venue": "Maxx Royal Resort Golf Belek",
       "title": "Private Event"
+    },
+    {
+      "iso": "",
+      "date": "",
+      "city": "",
+      "venue": "",
+      "title": "Yeni etkinlik"
     }
   ],
   "eventVisuals": {
@@ -242,5 +249,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:49:00.629Z"
+  "updatedAt": "2026-12-04T01:49:06.295Z"
 }

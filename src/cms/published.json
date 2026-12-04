@@ -223,8 +223,8 @@
       "title": "Wednesday Party"
     },
     {
-      "iso": "",
-      "date": "",
+      "iso": "2026-12-03",
+      "date": "03 ARA 2026",
       "city": "Antalya-Belek",
       "venue": "Maxx Royal Resort Golf Belek",
       "title": "Private Event"
@@ -249,5 +249,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:49:52.712Z"
+  "updatedAt": "2026-12-04T01:49:57.268Z"
 }

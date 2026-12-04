@@ -18,7 +18,7 @@
       "ogImage": "/media/hero-poster.jpg"
     },
     "hero": {
-      "youtubeId": "1XPITDoVZfw&t=4s",
+      "youtubeId": "1XPITDoVZfw",
       "start": 5,
       "videoDesktop": "",
       "videoMobile": "",
@@ -249,5 +249,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T10:18:24.785Z"
+  "updatedAt": "2026-12-04T10:18:34.807Z"
 }

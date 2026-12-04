@@ -230,8 +230,8 @@
       "title": "Private Event"
     },
     {
-      "iso": "",
-      "date": "",
+      "iso": "2026-12-04",
+      "date": "04 ARA 2026",
       "city": "",
       "venue": "",
       "title": "Yeni etkinlik"
@@ -249,5 +249,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-04T01:49:06.295Z"
+  "updatedAt": "2026-12-04T01:49:12.253Z"
 }

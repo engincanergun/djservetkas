@@ -239,9 +239,16 @@
     {
       "iso": "2026-12-09",
       "date": "09 ARA 2026",
-      "city": "",
+      "city": "Antalya",
       "venue": "Patrick Irish Pub",
       "title": "Wednesday Party"
+    },
+    {
+      "iso": "",
+      "date": "",
+      "city": "",
+      "venue": "",
+      "title": "Yeni etkinlik"
     }
   ],
   "eventVisuals": {
@@ -256,5 +263,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-08T17:00:25.977Z"
+  "updatedAt": "2026-12-08T17:00:31.353Z"
 }

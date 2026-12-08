@@ -246,7 +246,7 @@
     {
       "iso": "2026-12-12",
       "date": "12 ARA 2026",
-      "city": "",
+      "city": "Antalya",
       "venue": "Patrick Irish Pub",
       "title": "Saturday Party"
     }
@@ -263,5 +263,5 @@
       "altEn": "Mixer and stage detail"
     }
   },
-  "updatedAt": "2026-12-08T17:01:09.157Z"
+  "updatedAt": "2026-12-08T17:01:14.252Z"
 }
